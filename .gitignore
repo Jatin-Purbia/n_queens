@@ -1,0 +1,19 @@
+# dependencies and build output
+/node_modules
+/.next
+/coverage
+
+# local browser verification artifacts
+/.tmp-edge-*
+/desktop.png
+/mobile.png
+/mobile-verified.png
+
+# local environment files
+.env*
+!.env.example
+
+# editors and operating systems
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
