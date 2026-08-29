@@ -5,7 +5,6 @@
 
 # local browser verification artifacts
 /.tmp-edge-*
-/desktop.png
 /mobile.png
 /mobile-verified.png
 
